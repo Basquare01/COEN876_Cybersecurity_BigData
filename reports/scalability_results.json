@@ -1,0 +1,32 @@
+[
+    {
+        "data_volume": "25%",
+        "records": 4058668,
+        "median_execution_time_seconds": 0.527,
+        "throughput_records_per_second": 7699803.08,
+        "aggregation_groups": 15,
+        "trial_1_seconds": 0.524,
+        "trial_2_seconds": 0.636,
+        "trial_3_seconds": 0.527
+    },
+    {
+        "data_volume": "50%",
+        "records": 8111478,
+        "median_execution_time_seconds": 0.741,
+        "throughput_records_per_second": 10945001.24,
+        "aggregation_groups": 15,
+        "trial_1_seconds": 0.822,
+        "trial_2_seconds": 0.741,
+        "trial_3_seconds": 0.686
+    },
+    {
+        "data_volume": "100%",
+        "records": 16219729,
+        "median_execution_time_seconds": 1.495,
+        "throughput_records_per_second": 10849690.62,
+        "aggregation_groups": 15,
+        "trial_1_seconds": 1.56,
+        "trial_2_seconds": 1.495,
+        "trial_3_seconds": 1.272
+    }
+]

@@ -1,0 +1,623 @@
+{
+    "total_records": 16232943,
+    "total_columns": 81,
+    "numeric_candidate_columns": 77,
+    "column_quality": [
+        {
+            "column": "Dst Port",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Flow Duration",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Tot Fwd Pkts",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Tot Bwd Pkts",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "TotLen Fwd Pkts",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "TotLen Bwd Pkts",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Fwd Pkt Len Max",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Fwd Pkt Len Min",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Fwd Pkt Len Mean",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Fwd Pkt Len Std",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Bwd Pkt Len Max",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Bwd Pkt Len Min",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Bwd Pkt Len Mean",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Bwd Pkt Len Std",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Flow Byts/s",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 59721,
+            "infinite_values": 36039,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Flow Pkts/s",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 95760,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Flow IAT Mean",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Flow IAT Std",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Flow IAT Max",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Flow IAT Min",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Fwd IAT Tot",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Fwd IAT Mean",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Fwd IAT Std",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Fwd IAT Max",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Fwd IAT Min",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Bwd IAT Tot",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Bwd IAT Mean",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Bwd IAT Std",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Bwd IAT Max",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Bwd IAT Min",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Fwd PSH Flags",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Bwd PSH Flags",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Fwd URG Flags",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Bwd URG Flags",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Fwd Header Len",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Bwd Header Len",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Fwd Pkts/s",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Bwd Pkts/s",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Pkt Len Min",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Pkt Len Max",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Pkt Len Mean",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Pkt Len Std",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Pkt Len Var",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "FIN Flag Cnt",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "SYN Flag Cnt",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "RST Flag Cnt",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "PSH Flag Cnt",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "ACK Flag Cnt",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "URG Flag Cnt",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "CWE Flag Count",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "ECE Flag Cnt",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Down/Up Ratio",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Pkt Size Avg",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Fwd Seg Size Avg",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Bwd Seg Size Avg",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Fwd Byts/b Avg",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Fwd Pkts/b Avg",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Fwd Blk Rate Avg",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Bwd Byts/b Avg",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Bwd Pkts/b Avg",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Bwd Blk Rate Avg",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Subflow Fwd Pkts",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Subflow Fwd Byts",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Subflow Bwd Pkts",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Subflow Bwd Byts",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Init Fwd Win Byts",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Init Bwd Win Byts",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Fwd Act Data Pkts",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Fwd Seg Size Min",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Active Mean",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Active Std",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Active Max",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Active Min",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Idle Mean",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Idle Std",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Idle Max",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        },
+        {
+            "column": "Idle Min",
+            "null_values": 0,
+            "blank_values": 0,
+            "nan_values": 0,
+            "infinite_values": 0,
+            "non_numeric_values": 0
+        }
+    ]
+}

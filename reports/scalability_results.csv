@@ -1,0 +1,4 @@
+data_volume,records,median_execution_time_seconds,throughput_records_per_second,aggregation_groups,trial_1_seconds,trial_2_seconds,trial_3_seconds
+25%,4058668,0.527,7699803.08,15,0.524,0.636,0.527
+50%,8111478,0.741,10945001.24,15,0.822,0.741,0.686
+100%,16219729,1.495,10849690.62,15,1.56,1.495,1.272
